@@ -11,6 +11,9 @@ import paho.mqtt.client as mqtt
 import mysql.connector
 from mysql.connector import pooling
 from dotenv import load_dotenv
+
+load_dotenv()
+
 # Konfiguraatio
 MQTT_BROKER = os.getenv("MQTT_BROKER")
 MQTT_PORT = int(os.getenv("MQTT_PORT"))
